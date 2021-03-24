@@ -15,6 +15,13 @@ image::https://i.ibb.co/MBnTt7d/Screenshot-2021-03-24-170833.png[Boton Nuevo Esq
 Se puede apreciar los botones de nuevo esquema, este agrega los nombres de los nuevos esquemas en un Map, el cual se puede ligar con ID que nos ayudara a entablar conexiones con los los boxes.
 
 
+https://i.ibb.co/jZ04Bsv/Screenshot-2021-03-24-171238.png
+
+En esta imagen se puede visualizar de manera similar como la anterior, que existe el campo de agregar un nombre de tabla y luego un boton de nueva tabla que ayudara a establecer la conexión con el ID del esquema creado anteriormente.
+
+
+
+
 
 
 image::https://i.ibb.co/SNs9VPY/Whats-App-Image-2021-03-24-at-16-35-26.jpg[Panel secundario]

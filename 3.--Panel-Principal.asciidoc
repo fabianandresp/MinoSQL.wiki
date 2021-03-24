@@ -2,9 +2,18 @@ Esta es es panel Principal de MINOSQL
 En esta ventana podremos acceder a las principales funciones de la aplicación
 
 
+
 image::https://i.ibb.co/bLG77qr/Whats-App-Image-2021-03-24-at-16-37-23-png.jpg[Panel Principal]
 
 Ventana donde se agregaran las nuevas columnas con sus respectivos títulos
+
+
+
+
+image::https://i.ibb.co/MBnTt7d/Screenshot-2021-03-24-170833.png[Boton Nuevo Esquema]
+
+Se puede apreciar los botones de nuevo esquema, este agrega los nombres de los nuevos esquemas en un Map, el cual se puede ligar con ID que nos ayudara a entablar conexiones con los los boxes.
+
 
 
 

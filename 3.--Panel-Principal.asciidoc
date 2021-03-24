@@ -25,6 +25,12 @@ image::https://i.ibb.co/jZ04Bsv/Screenshot-2021-03-24-171238.png[boton nueva tab
 
 
 
+Estos botones que se encuentran al costado izquierdo de la tabla, ayudan al usuario a agregar filas para ingresar datos en la tabla. Debajo del anterior se encuentra un botón de borrar la linea, esto borra la linea y los datos ingresados.
+
+
+image::https://i.ibb.co/j6fCnCh/Screenshot-2021-03-24-171607.png[boton de agregar y eliminar]
+
+
 
 image::https://i.ibb.co/SNs9VPY/Whats-App-Image-2021-03-24-at-16-35-26.jpg[Panel secundario]
 

@@ -4,8 +4,14 @@ En esta ventana podremos acceder a las principales funciones de la aplicación
 
 image::https://i.ibb.co/bLG77qr/Whats-App-Image-2021-03-24-at-16-37-23-png.jpg[Panel Principal]
 
-Ventana donde se agregaran las nuevas columnas con sus respectivos títulos.
+Ventana donde se agregaran las nuevas columnas con sus respectivos títulos
+
+
+
 image::https://i.ibb.co/SNs9VPY/Whats-App-Image-2021-03-24-at-16-35-26.jpg[Panel secundario]
 
-Ventana principal donde se puede visualizar la tabla creada con sus columnas y datos ingresados.
+Ventana principal donde se puede visualizar la tabla creada con sus columnas y datos ingresados
+
+
+
 image::https://i.ibb.co/bLG77qr/Whats-App-Image-2021-03-24-at-16-37-23-png.jpg[Panel Principal con JTable]
